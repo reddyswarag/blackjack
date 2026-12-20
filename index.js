@@ -49,7 +49,9 @@ function rendergame(){
     }else if(sum === 21){
         message = "youve got black jack"
         console.log(message)
-        hadBlackJack = true
+        hasBlackJack = true
+        isAlive= false
+
     }else{
         message = "youre out of the game"
         console.log(message)
