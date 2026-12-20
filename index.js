@@ -51,6 +51,7 @@ function rendergame(){
         console.log(message)
         hasBlackJack = true
         isAlive= false
+        gameFinished = true
 
     }else{
         message = "youre out of the game"
@@ -80,7 +81,7 @@ function getRandomCard(){
 
     let randomNumber = Math.random()
     randomNumber *= 13
-    randomNumber = Math.floor(randomNumber)
+    randomNumber = Math.floor(randomNumber)+1
     if(randomNumber > 10){
         return 10
     }else if(randomNumber === 1){
